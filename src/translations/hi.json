@@ -1,0 +1,47 @@
+{
+  "navbar": {
+    "dashboard": "डैशबोर्ड",
+    "weather": "मौसम",
+    "profile": "प्रोफ़ाइल",
+    "logout": "लॉगआउट"
+  },
+  "auth": {
+    "loginTitle": "किसान लॉगिन",
+    "registerTitle": "किसान पंजीकरण",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "name": "पूरा नाम",
+    "location": "गांव / जिला",
+    "login": "लॉगिन",
+    "register": "पंजीकरण",
+    "loggingIn": "लॉगिन हो रहा है...",
+    "creatingAccount": "खाता बनाया जा रहा है...",
+    "noAccount": "क्या आपका खाता नहीं है?",
+    "haveAccount": "क्या आपका पहले से खाता है?"
+  },
+  "dashboard": {
+    "welcome": "स्वागत है",
+    "cropRecommendation": "फसल सुझाव",
+    "diseaseDetection": "रोग पहचान",
+    "weatherInsights": "मौसम जानकारी",
+    "smartIrrigation": "स्मार्ट सिंचाई सुझाव"
+  },
+  "confidence": {
+    "title": "एआई भविष्यवाणी विश्वास स्तर",
+    "high": "उच्च विश्वास",
+    "moderate": "मध्यम विश्वास",
+    "low": "कम विश्वास"
+  },
+  "weather": {
+    "temperature": "तापमान",
+    "humidity": "नमी",
+    "rainfall": "वर्षा",
+    "windSpeed": "हवा की गति"
+  },
+  "admin": {
+    "adminPanel": "एडमिन पैनल",
+    "manageFarmers": "किसानों का प्रबंधन",
+    "viewReports": "रिपोर्ट देखें"
+  }
+}

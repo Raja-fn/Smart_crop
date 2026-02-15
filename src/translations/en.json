@@ -1,0 +1,47 @@
+{
+  "navbar": {
+    "dashboard": "Dashboard",
+    "weather": "Weather",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "auth": {
+    "loginTitle": "Farmer Login",
+    "registerTitle": "Farmer Registration",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "location": "Village / District",
+    "login": "Login",
+    "register": "Register",
+    "loggingIn": "Logging in...",
+    "creatingAccount": "Creating Account...",
+    "noAccount": "Don’t have an account?",
+    "haveAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "cropRecommendation": "Crop Recommendation",
+    "diseaseDetection": "Disease Detection",
+    "weatherInsights": "Weather Insights",
+    "smartIrrigation": "Smart Irrigation Suggestion"
+  },
+  "confidence": {
+    "title": "AI Prediction Confidence",
+    "high": "High Confidence",
+    "moderate": "Moderate Confidence",
+    "low": "Low Confidence"
+  },
+  "weather": {
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "rainfall": "Rainfall",
+    "windSpeed": "Wind Speed"
+  },
+  "admin": {
+    "adminPanel": "Admin Panel",
+    "manageFarmers": "Manage Farmers",
+    "viewReports": "View Reports"
+  }
+}
